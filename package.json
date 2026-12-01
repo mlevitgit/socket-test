@@ -1,5 +1,10 @@
 {
   "name": "socket-test",
   "version": "1.0.0",
-  "dependencies": {}
+  "dependencies": {
+    "express": "^4.21.2",
+    "lodash": "^4.17.21",
+    "axios": "^1.7.9",
+    "esbuild": "^0.24.0"
+  }
 }
